@@ -1,0 +1,10 @@
+name: ara5929
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Garden & Orchard Curator — Collection of saved creole seeds (ARA 5929, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5929:
+    main: src/main.cr
